@@ -23,9 +23,9 @@ fi
 
 # brew casks
 apps=(
+  'brave-browser'
   'discord'
   'flux-app'
-  'google-chrome'
   'iterm2'
   'kap'
   'krita'
