@@ -174,10 +174,12 @@ if [[ ! $(command -v rbenv) ]]; then
   brew install rbenv
 fi
 
-# install java
+# install java 25
 if [[ ! $(command -v java) ]]; then
-  echo 'Installing java...'
-  brew install openjdk
+  echo 'Installing Java...'
+  brew install openjdk@25
+  echo 'Symlink Java:'
+  echo '  sudo ln -sfn $(brew --prefix openjdk@25)/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk'
 fi
 
 # compile Vim plugin YouCompleteMe

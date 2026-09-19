@@ -131,9 +131,8 @@ export BAT_THEME="Solarized (light)" # fzf preview
 export BAT_PAGER="less -R"
 
 # Java
-export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"
-# https://docs.gradle.org/current/userguide/compatibility.html
-# export JAVA_HOME=$(/usr/libexec/java_home -v 17)
+export JAVA_HOME=$(/usr/libexec/java_home -v 25)
+export PATH="$JAVA_HOME/bin:$PATH" # "$(brew --prefix openjdk@25)/libexec/openjdk.jdk/Contents/Home/bin:$PATH"
 
 # Homebrew
 # https://docs.brew.sh/Analytics#opting-out
