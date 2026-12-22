@@ -32,14 +32,14 @@ Run [install](https://github.com/remarkablemark/dotfiles/blob/master/install.sh)
 If [Vundle](https://github.com/VundleVim/Vundle.vim) isn't installed, you can install it manually:
 
 ```sh
-git clone https://github.com/VundleVim/Vundle.vim.git ~/dotfiles/bundle/Vundle.vim
+git clone https://github.com/VundleVim/Vundle.vim.git ~/dotfiles/vim/bundle/Vundle.vim
 vim +PluginInstall +qall
 ```
 
 If [YouCompleteMe](https://github.com/ycm-core/YouCompleteMe) isn't compiled, you can compile it manually:
 
 ```sh
-python3 bundle/YouCompleteMe/install.py --all
+python3 ~/dotfiles/vim/bundle/YouCompleteMe/install.py --all
 ```
 
 ## Shell
