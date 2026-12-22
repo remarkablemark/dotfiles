@@ -100,10 +100,12 @@ tree -I bundle
 │   │       └── php.vim
 │   ├── coc-settings.json
 │   └── vimrc
+├── yamllint
+│   └── config.yml
 ├── zshenv
 └── zshrc
 
-4 directories, 13 files
+5 directories, 14 files
 ```
 
 ## License
