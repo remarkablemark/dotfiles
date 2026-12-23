@@ -18,7 +18,6 @@ Plugin 'VundleVim/Vundle.vim'
 " see :h vundle for more details or wiki for FAQ
 
 " Keep Plugin commands between vundle#begin/end.
-Plugin 'Quramy/tsuquyomi'
 Plugin 'Raimondi/delimitMate'
 Plugin 'altercation/vim-colors-solarized'
 Plugin 'chaimleib/vim-renpy'
@@ -36,6 +35,7 @@ Plugin 'vim-airline/vim-airline'
 Plugin 'vim-airline/vim-airline-themes'
 Plugin 'ycm-core/YouCompleteMe'
 " :CocUpdate - updates pyright and ruff
+" :CocInstall coc-tsserver
 
 " All of your Plugins must be added before the following line
 call vundle#end()
