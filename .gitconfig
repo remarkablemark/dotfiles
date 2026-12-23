@@ -1,6 +1,3 @@
-# [includeif "gitdir:~/Code/work/"]
-# 	path = "~/Code/work/.gitconfig"
-
 [branch]
 	sort = -committerdate
 
@@ -13,7 +10,7 @@
 [core]
 	editor = /opt/homebrew/bin/vim
 	ignorecase = false
-  excludesfile = "~/.gitignore"
+	excludesfile = "~/.gitignore"
 
 [gpg]
 	format = ssh
@@ -38,3 +35,6 @@
 	email = mark@remarkablemark.org
 	name = Mark
 	signingkey = "~/.ssh/id_ed25519.pub"
+
+[includeif "gitdir:~/Code/work/"]
+	path = "~/Code/work/.gitconfig"
