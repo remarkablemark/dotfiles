@@ -24,6 +24,7 @@ Plugin 'altercation/vim-colors-solarized'
 Plugin 'chaimleib/vim-renpy'
 Plugin 'ctrlpvim/ctrlp.vim'
 Plugin 'dense-analysis/ale'
+Plugin 'fatih/vim-go', { 'do': ':GoUpdateBinaries' }
 Plugin 'junegunn/fzf'
 Plugin 'junegunn/fzf.vim'
 Plugin 'leafgarland/typescript-vim'
@@ -266,3 +267,9 @@ hi CocInlayHint ctermfg=241 ctermbg=255 cterm=italic
 " Symbol/reference
 hi CocHighlightText ctermbg=254 cterm=NONE
 hi CocHighlightRead ctermbg=254 cterm=NONE
+
+""
+" Golang
+""
+let g:go_def_mode = 'gopls'
+let g:go_info_mode = 'gopls'
