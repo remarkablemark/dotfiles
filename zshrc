@@ -137,6 +137,3 @@ export PATH="$JAVA_HOME/bin:$PATH" # "$(brew --prefix openjdk@25)/libexec/openjd
 # Homebrew
 # https://docs.brew.sh/Analytics#opting-out
 export HOMEBREW_NO_ANALYTICS=1
-
-# GitHub
-export GITHUB_TOKEN=$(gh auth token)
