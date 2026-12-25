@@ -134,8 +134,14 @@ if [[ ! -d vim/bundle/Vundle.vim/ ]]; then
 
   echo 'Installing Vim plugins via Vundle...'
   vim +PluginInstall +qa
+
+  echo 'Installing Python/JavaScript extensions...'
   npm ci --prefix vim/bundle/coc.nvim/
   vim +'CocInstall -sync coc-pyright' +'CocInstall -sync coc-tsserver' +qa!
+
+  echo 'Installing Go binaries...'
+  vim +GoInstallBinaries +qa
+
   brew install ruff
   echo 'Vim plugins installed.'
 fi
