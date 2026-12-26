@@ -104,14 +104,6 @@ source $ZSH/oh-my-zsh.sh
 # Custom
 ##
 
-# /usr/bin must not occur before /usr/local/bin in your PATH
-# otherwise system-provided programs will be used instead of those
-# provided by Homebrew
-export PATH="/usr/local/bin:$PATH"
-
-# Ruby needs to be compiled with the latest OpenSSL
-export PATH="/usr/local/opt/openssl@3/bin:$PATH"
-
 # Load rbenv automatically by appending
 # the following to ~/.zshrc:
 eval "$(rbenv init - zsh)"
@@ -131,8 +123,8 @@ export BAT_THEME="Solarized (light)" # fzf preview
 export BAT_PAGER="less -R"
 
 # Java
-export JAVA_HOME=$(/usr/libexec/java_home -v 25)
-export PATH="$JAVA_HOME/bin:$PATH" # "$(brew --prefix openjdk@25)/libexec/openjdk.jdk/Contents/Home/bin:$PATH"
+# export JAVA_HOME=$(/usr/libexec/java_home -v 25)
+# export PATH="$JAVA_HOME/bin:$PATH" # "$(brew --prefix openjdk@25)/libexec/openjdk.jdk/Contents/Home/bin:$PATH"
 
 # Homebrew
 # https://docs.brew.sh/Analytics#opting-out
