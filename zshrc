@@ -129,3 +129,6 @@ export BAT_PAGER="less -R"
 # Homebrew
 # https://docs.brew.sh/Analytics#opting-out
 export HOMEBREW_NO_ANALYTICS=1
+
+# Go
+export PATH="$PATH:$(go env GOPATH)/bin"
