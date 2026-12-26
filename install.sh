@@ -96,26 +96,6 @@ if [[ ! $(command -v zsh) ]]; then
   brew install zsh
 fi
 
-# install Oh My Zsh
-# https://github.com/ohmyzsh/ohmyzsh
-if [[ ! -d ~/.oh-my-zsh/ ]]; then
-  echo 'Installing Oh My Zsh...'
-  sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
-fi
-
-# copy and update Oh My Zsh config
-if [[ ! -f ~/.zshrc ]]; then
-  # echo 'Copying and updating Oh My Zsh config...'
-  # cat ~/.oh-my-zsh/templates/zshrc.zsh-template >> ~/.zshrc
-  # sed -i '' 's/robbyrussell/sammy/' ~/.zshrc
-  # echo '' >> ~/.zshrc
-  # cat zshrc >> ~/.zshrc
-  echo 'Symlinking Oh My Zsh...'
-  ln -sf "$(pwd)/zshrc" ~/.zshrc
-  ln -sf "$(pwd)/zshenv" ~/.zshenv
-  source ~/.zshrc
-fi
-
 # install nvm
 # https://github.com/nvm-sh/nvm#install--update-script
 if [[ ! -d ~/.nvm/ ]]; then
@@ -181,12 +161,12 @@ if [[ ! $(command -v rbenv) ]]; then
 fi
 
 # install java 25
-if [[ ! $(command -v java) ]]; then
-  echo 'Installing Java...'
-  brew install openjdk@25
-  echo 'Symlink Java:'
-  echo '  sudo ln -sfn $(brew --prefix openjdk@25)/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk'
-fi
+# if [[ ! $(command -v java) ]]; then
+#   echo 'Installing Java...'
+#   brew install openjdk@25
+#   echo 'Symlink Java:'
+#   echo '  sudo ln -sfn $(brew --prefix openjdk@25)/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk'
+# fi
 
 # compile Vim plugin YouCompleteMe
 # https://github.com/ycm-core/YouCompleteMe#macos
@@ -248,6 +228,21 @@ if [[ ! $(command -v yamllint) ]]; then
   brew install yamllint
   mkdir -p ~/.config/yamllint/
   ln -sf "$(pwd)/yamllint/config.yml " ~/.config/yamllint/config
+fi
+
+# install Oh My Zsh
+# https://github.com/ohmyzsh/ohmyzsh
+if [[ ! -d ~/.oh-my-zsh/ ]]; then
+  echo 'Installing Oh My Zsh...'
+  sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+fi
+
+# update Oh My Zsh config
+if [[ ! -f ~/.zshrc ]]; then
+  echo 'Symlinking Oh My Zsh...'
+  ln -sf "$(pwd)/zshrc" ~/.zshrc
+  ln -sf "$(pwd)/zshenv" ~/.zshenv
+  source ~/.zshrc
 fi
 
 # restart shell
